@@ -1,6 +1,7 @@
 # Technical Working Group for Segment 4
 
-## GOAL - What are the user features we suggest to drive innovation* for Entrepreneurs and Non-profit organizations?
+## GOAL 
+What are the user features we suggest to drive innovation for Entrepreneurs and Non-profit organizations?
  
 ## OUTCOMES
 
