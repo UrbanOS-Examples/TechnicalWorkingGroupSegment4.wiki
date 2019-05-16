@@ -25,6 +25,7 @@ Artifacts:
 - User identification
 - Feature ideation
 - List of Model orgs who have successfully implemented these features
+[Ideation Summary](https://github.com/SmartColumbusOS/TechnicalWorkingGroupSegment4/wiki/Ideation-Summary)
 
 ### April 25 - Prioritize
 
