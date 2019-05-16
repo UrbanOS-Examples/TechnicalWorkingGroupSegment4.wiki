@@ -30,10 +30,11 @@ Artifacts:
 
 Artifacts:
 
-- Draft of ideal features with potential use cases and supporting data?
-- Compare and contrast current OS with future features
+- -Draft of ideal features with potential use cases and supporting data?-
+- -Compare and contrast current OS with future features-
+- Updated the milestone goals to focus on personas for nonprofits and entrepreneurs
 
-### March 23 - Validate
+### May 23 - Prioritize and Validate
 
 Artifacts:
  
